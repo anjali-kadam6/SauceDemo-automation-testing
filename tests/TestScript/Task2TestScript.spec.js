@@ -23,4 +23,4 @@ test('Handle New Tab using Promise.all()', async ({ page, context }) => {
     // Step 6: Verify the heading
     await expect(newPage.locator('h3')).toHaveText('New Window');
 
-});                 --
+});                 
